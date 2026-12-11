@@ -1,8 +1,8 @@
 # CivicLoop — Project Progress
 
-**Last updated:** 18 November 2026  
+**Last updated:** 11 December 2026  
 **Program:** Anveshana 2026–27  
-**MVP demonstration target:** 24 November 2026  
+**Original MVP demonstration target:** 24 November 2026 (date has passed; this document records implementation status and does not assert that a demonstration occurred.)  
 **Source of truth:** Merged code on `main`, merged pull requests, and verified contributor reports.
 
 > This file tracks implementation progress. A planned requirement is not considered implemented until the code is present and its relevant verification has been completed. Update this file whenever a milestone is completed or its scope/status changes.
@@ -111,4 +111,3 @@ For each update:
 3. Record the verification actually performed and by whom; distinguish automated checks from contributor-reported local checks.
 4. Move a milestone to **Complete** only when its exit criteria are met.
 5. Update the next milestone and any changed risks or scope boundaries.
-
