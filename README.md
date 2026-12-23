@@ -31,6 +31,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before making changes. Work on a focused
 
 The repository has completed the initial application foundation (Phase 1) and local PostgreSQL infrastructure (Phase 2.1). The frontend and backend are separate TypeScript applications; PostgreSQL 16 is configured for local development through Docker Compose. Prisma integration, the initial database schema, authentication, RBAC and citizen/authority complaint workflows remain pending. See [Project Progress](docs/PROJECT_PROGRESS.md) for the current implementation status. Planned features are not claims of completed functionality.
 
-**MVP demonstration target:** 24 November 2026  
+**Original MVP demonstration target:** 24 November 2026 (date has passed; see [Project Progress](docs/PROJECT_PROGRESS.md) for verified implementation status).  
 **Program:** Anveshana 2026–27  
 **License:** MIT
