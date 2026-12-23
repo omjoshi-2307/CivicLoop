@@ -2,7 +2,7 @@
 
 **Tagline:** Complaints That Don't Disappear  
 **Program:** Anveshana 2026–27  
-**MVP demonstration target:** 24 November 2026  
+**Original MVP demonstration target:** 24 November 2026 (past; this document does not record whether the demonstration occurred)  
 **Document status:** Project baseline; implementation in progress
 
 ## 1. What is CivicLoop?
